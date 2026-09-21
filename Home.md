@@ -1,6 +1,6 @@
 # Library Checker Solutions
 
-Welcome to my solutions for [[Library Checker](https://judge.yosupo.jp/)](https://judge.yosupo.jp/).
+Welcome to my solutions for [Library Checker](https://judge.yosupo.jp/).
 
 This wiki contains my implementations and documentation for problems from Library Checker.
 
